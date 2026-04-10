@@ -1,0 +1,13 @@
+### health-проверка
+GET http://localhost:8080/health
+
+### создать пользователя
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "name": "Ivan Petrov",
+  "email": "ivan@example.com",
+  "role": "SPEAKER",
+  "bio": "Java developer"
+}

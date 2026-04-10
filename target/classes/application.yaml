@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: recruit-speakers
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/speakers_db
+    username: speakers_user
+    password: speakers_pass
+    driver-class-name: org.postgresql.Driver
